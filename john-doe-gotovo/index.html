@@ -4,6 +4,8 @@
 	JOHN DOE ---- GOTOVI RAD
 	========================
 
+		TODO: dodaj boju (#) na drugu sekciju
+
 		NOTE #1:
 			2 stvari nisu napravljene: about me slika i ona 2 gumba nisu dobro rasporedena
 		
@@ -70,10 +72,10 @@
 
 	</section>
 
-	<section class="container maxw">
+	<section class="container maxw h2_sekcija">
 
 		<div class="hero-2 flex">
-			<div class="hero-2-left">
+			<div class="hero-2-left" style="background-image: url('/assets/img/about_shap_bg\ 1.svg');">
 				<h2>About Me</h2>
 				<hr class="zuti_hr">
 			</div>
@@ -83,8 +85,10 @@
 				<br>
 				<p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nu pariatur excepteur sint occaecat.</p>
 
-				<button class="popunjeno">View works</button>
-				<button class="proziraca">Download CV</button>
+				<div class="h2r-buttons">
+					<button class="popunjeno">View works</button>
+					<button class="proziraca">Download CV</button>
+				</div>
 			</div>
 		</div>
 
@@ -159,8 +163,10 @@
 						<label for="name">NAME</label><br>
 						<input type="text" id="name" name="name" placeholder="Type your name"><br><br>
 						
-						<label>PHONE NUMBER</label>
-						<label for="email">EMAIL</label>
+						<div class="ona_2_davla_labela">
+							<label>PHONE NUMBER</label>
+							<label for="email" class="label_mail">EMAIL</label>
+						</div>
 
 						<div class="ona_2_davla">
 							<input type="tel" id="phone_num" name="phone_num" placeholder="Type your phone number">

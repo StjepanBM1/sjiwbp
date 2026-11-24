@@ -43,6 +43,8 @@ nav {
     border-radius: 4px;
     border: 2px solid #FEB633;
 
+    box-sizing: border-box;
+
     color: #FEB633;
     font-family: Poppins;
     font-size: 20px;
@@ -50,15 +52,32 @@ nav {
     font-weight: 500;
     line-height: 35px; /* 175% */
 
-    padding: 15px 70px 15px 70px;
-
     margin-top: 45px;
+
+    width: 220px;
+    height: 64px;
+}
+
+.proziraca:first-of-type {
+    width: 260px;
+}
+
+button {
+    white-space: nowrap;
+}
+
+.proziraca:hover {
+    background-color: #FEB633;
+    color: #FFF;
+    transition: all 0.3s ease;
 }
 
 .popunjeno {
     background-color: #FEB633;
     border-radius: 4px;
     border: 2px solid #FEB633;
+
+    box-sizing: border-box;
 
     color: #FFF;
     font-family: Poppins;
@@ -67,9 +86,16 @@ nav {
     font-weight: 500;
     line-height: 35px; /* 175% */
 
-    padding: 15px 70px 15px 70px;
+    width: 192px;
+    height: 64px;
 
     margin-top: 45px;
+}
+
+.popunjeno:hover {
+    background-color: transparent;
+    color: #FEB633;
+    transition: all 0.3s ease;
 }
 
 /* headeri */
@@ -137,6 +163,8 @@ a {
     width: 100px;
     height: 4px;
     background: #FEB633;
+    border: none;
+    box-sizing: border-box;
 }
 
 p {
@@ -167,23 +195,46 @@ span {
     margin-left: 95px;
 }
 
+
 /* str 2 */
 .hero-2 {
     margin-top: 120px;
     margin-bottom: 240px;
     align-content: center !important;
     justify-content: center !important;
+
+    gap: 60px;
 }
 
 .hero-2-left {
-    margin-right: 132px;
-    margin-left: 20px;
-    margin-top: 120px;
+    width: 427px;
+    height: 265px;
 
+    background-repeat: no-repeat;
+    background-position: left;
+
+}
+
+.hero-2-left>h2 {
+    position: relative;
+    top: 135px;
+    left: 130px;
+}
+
+
+.hero-2-left>hr {
+    position: relative;
+    left: 130px;
+    top: 150px
 }
 
 .hero-2-right {
     max-width: 600px;
+}
+
+.h2r-buttons {
+    display: flex;
+    gap: 30px;
 }
 
 /* str 3 */
@@ -206,12 +257,16 @@ span {
 }
 
 .h3-div {
-    width: auto;
+    width: 570px;
     height: 315px;
+
     box-sizing: border-box;
     border-radius: 10px;
-    padding: 60px 80px 64px 80px;
+
+    padding-left: 80px;
+    padding-right: 80px;
 }
+
 .h3-div>p {
     color: #FFF;
     font-family: Poppins;
@@ -219,9 +274,20 @@ span {
     font-style: normal;
     font-weight: 400;
     line-height: 30px; /* 187.5% */
+
+    padding-top: 15px;
 }
 
-#h3-d-1 { background-color: #24b2fe83; }
+.h3-div>h3 {
+    padding-top: 20px;
+}
+
+.h3-div>img {
+    height: 60px;
+    padding-top: 60px;
+}
+
+#h3-d-1 { background-color: rgba(36, 176, 254, 0.5); }
 #h3-d-2 { background-color: rgba(254, 187, 36, 0.5); }
 #h3-d-3 { background-color: rgba(214, 54, 208, 0.5); }
 #h3-d-4 { background-color: rgba(2, 204, 71, 0.5); }
@@ -265,10 +331,13 @@ label {
 input {
     height: 60px;
     background-color: #363737;
+    border: none;
+    box-sizing: border-box;
 }
 
 #name {
-    width: 100%;
+    width: 770px;
+    padding-left: 25px;
 }
 
 .ona_2_davla {
@@ -276,13 +345,21 @@ input {
     gap: 30px;
 }
 
-.ona_2_davla input {
-    width: 50%;
+.ona_2_davla>input {
+    width: 370px;
+    padding-left: 25px;
+}
+
+.ona_2_davla_labela {
+    display: flex;
+    gap: 285px;
 }
 
 input[type=submit] {
     width: 192px;
     height: 60px;
+
+    padding: 0;
 
     border-radius: 4px;
     border: 2px solid #FEB633;
@@ -336,6 +413,14 @@ textarea {
     width: 770px;
     height: 235px;
     background: #363737;
+    border: none;
+
+    box-sizing: border-box;
+
+    padding-left: 25px;
+    padding-top: 20px;
+
+    resize: none;
 }
 
 /* str 5 */
@@ -346,5 +431,5 @@ textarea {
     align-items: center;
 
     margin-top: 350px;
-    margin-bottom: 395;
+    margin-bottom: 395px;
 }
