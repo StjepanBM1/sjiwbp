@@ -197,13 +197,19 @@ span {
     margin-left: 95px;
 }
 
-
 /* str 2 */
+.h2_sekcija {
+    padding-top: 120px;
+    padding-bottom: 240px;
+    background-color: #303131;
+
+    margin-left: 0px;
+    margin-right: 0px;
+}
+
 .hero-2 {
-    margin-top: 120px;
-    margin-bottom: 240px;
-    align-content: center !important;
-    justify-content: center !important;
+    align-content: center;
+    justify-content: center;
 
     gap: 60px;
 }
